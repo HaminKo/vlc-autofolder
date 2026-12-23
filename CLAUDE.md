@@ -10,7 +10,7 @@ Don't build what's under "Later" in docs/todo.md until asked.
 - Real paths: docs/local.md (gitignored). VLC isn't on PATH; commands call it by full path.
 
 ## Working style
-- One to-do per chat, built with the /build-todo skill: `/build-todo N`, or `/build-todo N, step B` for one step of a bigger to-do. Write new to-dos with /add-todo.
+- One to-do per chat, built with the /build-issue skill: `/build-issue N`, or `/build-issue N, step B` for one step of a bigger to-do. Write new to-dos with /add-issue.
 - Commit after each working step. End a step with the finish-step skill.
 
 ## Build specifics
