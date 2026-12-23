@@ -3,14 +3,16 @@
 ## Goal
 Open one video in VLC 3.0.24 on Windows (e.g. a double-click in Explorer), and the other videos in its folder are added to the playlist automatically, in the chosen sort order and around the playing file, so Next and Previous work. The full brief is in docs/spec.md.
 
-Don't build what's under "Later" in docs/todo.md until asked.
+Don't build issues labelled `someday` until asked.
 
 ## User and environment
 - Windows 11; VLC 3.0.24 (its embedded Lua is **5.1**); Windows PowerShell 5.1 (no pwsh). Shell: PowerShell in the VS Code terminal.
 - Real paths: docs/local.md (gitignored). VLC isn't on PATH; commands call it by full path.
 
 ## Working style
-- One to-do per chat, built with the /build-issue skill: `/build-issue N`, or `/build-issue N, step B` for one step of a bigger to-do. Write new to-dos with /add-issue.
+- Tracker: GitHub issues in this repo, board "vlc-autofolder" (user project 4); rules in docs/tracker.md. #N = To do N.
+- The repo is public: everyone can read issues and their comments. No personal paths, logins or real names in them.
+- One issue per chat, built with the /build-issue skill: `/build-issue N`, or `/build-issue N, step B` for one step of a bigger issue. Write new issues with /add-issue.
 - Commit after each working step. End a step with the finish-step skill.
 
 ## Build specifics
@@ -49,7 +51,7 @@ Don't build what's under "Later" in docs/todo.md until asked.
 **Review checklist:** none yet: the built-in code-review skill.
 
 ## Status
-Now and next: the "Where we are" block at the top of docs/todo.md.
+Now and next: the In progress and Todo cards on the board (docs/tracker.md).
 
 ## Decisions
 Reasons, who decided, and what was rejected: docs/decisions.md.
@@ -75,8 +77,8 @@ Reasons, who decided, and what was rejected: docs/decisions.md.
 - docs/guide.md: the details for users (settings file, one-instance table, troubleshooting, limitations, install details)
 - docs/spec.md: the original brief
 - docs/local.md: this PC's paths and commands; gitignored
-- docs/todo.md: the list; docs/todo/: one file per to-do, with a Progress list once it is built in steps
-- docs/archive/: finished to-dos' files, read only when a to-do names one
+- docs/tracker.md: rules for the issues
+- docs/archive/: to-do files from before 2026-12-23, read only when an issue or doc names one
 - docs/manual-test.md: the manual test checklist, on the installed VLC
 - docs/decisions.md
 - docs/research/: one file per topic (vlc-lua-api.md; vlc-startup-time.md: why VLC's first start is slow)

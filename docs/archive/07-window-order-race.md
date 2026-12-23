@@ -1,3 +1,5 @@
+Moved to issue #7 on 2026-12-23; this copy is no longer updated.
+
 # To do 7: Playlist window sometimes shows a new folder in the wrong order (medium)
 
 The user agreed to a Someday to-do for this (2026-11-14), found while making the README pictures.

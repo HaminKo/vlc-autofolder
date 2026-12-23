@@ -2,6 +2,13 @@
 
 One entry per decision, newest first. Each entry has the date and the decision as its heading, then the reason, who decided, and what was rejected and why.
 
+## 2026-12-23: To-dos are GitHub issues on a Projects board
+- **Rule:** docs/todo.md and docs/todo/ are gone. Every to-do is an issue with the same number (#N = To do N) on a private board; rules in docs/tracker.md. The six "Later" ideas are issues #9 to #14, label `someday`. Decisions and research stay in git. An issue closes only when the user pushes a commit that says "Fixes #N", written after the user's test.
+- **Reason:** one way to track work in all the user's projects, which Hermes can also read and update; the list file no longer changes with nearly every commit (measured in the user's sc-map-library, which moved first).
+- **Also:** the issues are public, like the repo; the board is private. The repo's Projects tab stays off: the board works without it. The Tracker line in CLAUDE.md says "this repo" instead of the repo's full name, since the owner is the GitHub login; tracker.py reads it from the git remote.
+- **Who:** the user approved moving all projects and "this repo" in the Tracker line. Claude chose the details while the user slept: #7 stays in Backlog with the label `research-first`; no area labels; no "Public release" milestone, since the project is released and both items on that list were done.
+- **Rejected:** keeping the list in files; renumbering; keeping "Later" in a docs file; the login in the Tracker line.
+
 ## 2026-11-19: README and guide say "Released" with no version number
 - **Rule:** the status line in README.md ("## Status") and docs/guide.md ("## What works") says "Released; versions and what changed: CHANGELOG.md", with no version number or date. The version stays only in CHANGELOG.md and the dialog's `descriptor()`. This replaces the "In development" those lines held until the 0.1.0 release.
 - **Reason:** a version number in the README goes stale at the next release unless someone remembers two more files; GitHub already shows the latest release beside the repo. The README rule also says no numbers that change often.
@@ -12,7 +19,7 @@ One entry per decision, newest first. Each entry has the date and the decision a
 - **Rule:** a ruleset "Protect main" on the default branch blocks deleting it and force-pushing to it, with no bypass (not even the owner). Normal pushes need no pull request or review. To rewrite history on purpose (e.g. to remove a committed secret), turn the ruleset off in Settings → Rules → Rulesets, push, and turn it on again.
 - **Reason:** the history is public now; a force-push would leave every clone out of step with GitHub.
 - **Who:** the user, taking Claude's suggestion. Secret scanning and push protection were suggested and left off (the user moved on without turning them on).
-- **Also:** the Projects tab is off (unused; the to-dos are in docs/todo.md).
+- **Also:** the Projects tab is off (unused; the to-dos are in docs/todo.md). Since 2026-12-23 they are issues; the tab is still off.
 - **Skipped for now:** a social preview image (GitHub's own card shows the name and description; `playlist.png` is 1122×696, not 2:1, so sites would crop it, and its text is unreadable at thumbnail size), issue templates, CONTRIBUTING and Code of Conduct (no reports yet; a bug-report template once the first vague report comes), private vulnerability reporting and Dependabot (no dependencies, no server), a CI workflow (a to-do if wanted).
 
 ## 2026-11-14: The repo is public, with version 0.1.0 as a tag and a GitHub Release
